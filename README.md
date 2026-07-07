@@ -1,9 +1,7 @@
 # NutriTrack
 NutriTrack is a nutrition tracking native Android app that helps patients login securely, complete their nutrition and behavioral questionnaire, view personalised insights, and interact with fruit data and AI-generated guidance. The app is built around a clean and extensible MVVM structure where data flows through Data Access Objects (DAOs), repositories and view models instead of being handled directly inside screens.
 
-## Introduction
 The app features authentication, patient profile management, questionnaire recording, nutrition insights, fruit fact lookups, and clinician/admin analytics. It stores user and health data locally, keeps users signed in until they log out, with a consistent navigation flow to guide users through appropriate screens based on their current state.
-
 
 ## Design
 The project follows an MVVM architecture using ViewModels with a clear separation of concerns between UI and business logic. Screens are only responsible for displaying data and handling user interactions, while ViewModels manage the underlying state, validation, data synchronization and business logic. This decouples the UI from the business logic, allowing for lifecycle-aware state management, ensuring that state is preserved across configuration changes and the UI can be modified without affecting the underlying business logic. 
